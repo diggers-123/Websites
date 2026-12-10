@@ -184,11 +184,14 @@ header a[href^="tel:"]{display:flex;align-items:center;justify-content:flex-end;
 .doc .updated{font-size:1rem;color:var(--steel-2)}
 .doc ul{padding-left:1.2rem}.doc li{margin:.35rem 0}
 .doc .callout{border-left:4px solid currentColor;padding:.25rem 0 .25rem 1rem;margin:1.5rem 0}
+/* Menu links glide to their section instead of jumping (off for people who ask for less motion). */
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+[id]{scroll-margin-top:1rem}
 </style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
-<div class="demo-bar"><strong>Demo website.</strong> A sample made for JL Plastering Services to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
+<div class="demo-bar" role="region" aria-label="Demo notice"><strong>Demo website.</strong> A sample made for JL Plastering Services to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
 
 <header>
  <div class="wrap">
@@ -244,6 +247,6 @@ header a[href^="tel:"]{display:flex;align-items:center;justify-content:flex-end;
   <p class="fine">Demo website made as a sample. Not the official website of JL Plastering Services and not endorsed by them. Reviews are quoted word for word from public Google reviews; rating and count as shown on Google on 6 December 2026.</p>
  </div>
 </footer>
-<div class="callbar"><a class="btn btn-steel" href="tel:+447834996664">Call Jakub</a><a class="btn btn-line" href="index.html#quote">Get a quote</a></div>
+<div class="callbar" role="region" aria-label="Call and contact"><a class="btn btn-steel" href="tel:+447834996664">Call Jakub</a><a class="btn btn-line" href="index.html#quote">Get a quote</a></div>
 </body>
 </html>

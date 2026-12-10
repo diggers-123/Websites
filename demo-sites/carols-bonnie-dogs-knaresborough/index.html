@@ -207,11 +207,14 @@ dd,dd a{overflow-wrap:anywhere}
 /* Tap areas of at least 44px for phone links that stand on their own line. */
 header a[href^="tel:"]{display:flex;align-items:center;justify-content:flex-end;min-height:44px}
 @media(max-width:519px){header .pnav{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;white-space:normal}}
+/* Menu links glide to their section instead of jumping (off for people who ask for less motion). */
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+[id]{scroll-margin-top:1rem}
 </style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
-<div class="demo-bar"><strong>Demo website.</strong> A sample made for Carol's Bonnie Dogs to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
+<div class="demo-bar" role="region" aria-label="Demo notice"><strong>Demo website.</strong> A sample made for Carol's Bonnie Dogs to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
 
 <header>
  <div class="wrap">
@@ -327,7 +330,7 @@ header a[href^="tel:"]{display:flex;align-items:center;justify-content:flex-end;
   <p class="fine">Demo website made as a sample. Not the official website of Carol's Bonnie Dogs and not endorsed by them. Reviews are quoted word for word from public Google reviews; rating and count as shown on Google on 6 December 2026.</p>
  </div>
 </footer>
-<div class="callbar"><a class="btn btn-teal" href="tel:+447512109295">Call 07512&nbsp;109295</a></div>
+<div class="callbar" role="region" aria-label="Call and contact"><a class="btn btn-teal" href="tel:+447512109295">Call 07512&nbsp;109295</a></div>
 
 <script>
 (function(){var r=document.querySelector('#hours tr[data-d="'+new Date().getDay()+'"]');if(r)r.className='today';})();
@@ -359,6 +362,7 @@ header a[href^="tel:"]{display:flex;align-items:center;justify-content:flex-end;
    el.addEventListener('blur',function(){if(el.value.trim()||wrap(el).classList.contains('bad'))show(el,check(el))});
    el.addEventListener('input',function(){if(wrap(el).classList.contains('bad')&&check(el))show(el,true)});
   });
+  var fnote=f.querySelector('.note');if(fnote)fnote.setAttribute('role','status');
   f.addEventListener('submit',function(ev){
    ev.preventDefault();
    var old=f.querySelector('.summary');if(old)old.remove();

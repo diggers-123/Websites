@@ -201,15 +201,18 @@ header .wrap{flex-wrap:wrap}
 .seg{grid-template-columns:repeat(auto-fit,minmax(min(100%,7.5rem),1fr))}
 @media(max-width:519px){header .pnav{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;white-space:normal}}
 .facts dd{font-variant-numeric:tabular-nums}
+/* Menu links glide to their section instead of jumping (off for people who ask for less motion). */
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+[id]{scroll-margin-top:1rem}
 </style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
-<div class="demo-bar"><strong>Demo website.</strong> A sample made for G-Force Security to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
+<div class="demo-bar" role="region" aria-label="Demo notice"><strong>Demo website.</strong> A sample made for G-Force Security to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
 
 <header>
  <div class="wrap">
-  <a class="name" href="#top"><picture><source srcset="images/gforce-logo.webp" type="image/webp"><img src="images/gforce-logo.png" alt="" width="280" height="245"></picture><span><b>G-Force Security</b><small>Intruder alarms and CCTV, Harrogate</small></span></a>
+  <a class="name" href="#top"><picture><source srcset="images/gforce-logo-160.webp 160w, images/gforce-logo.webp 280w" sizes="80px" type="image/webp"><img src="images/gforce-logo.png" alt="" width="280" height="245"></picture><span><b>G-Force Security</b><small>Intruder alarms and CCTV, Harrogate</small></span></a>
   <p class="lh">Steve<br><a href="tel:+447866618368">07866&nbsp;618368</a></p>
  </div>
  <nav class="wrap pnav" aria-label="On this page"><a href="#services">Services</a><a href="#who">Homes and business</a><a href="#reviews">Reviews</a><a href="#enquiry">Send an enquiry</a></nav>
@@ -224,7 +227,7 @@ header .wrap{flex-wrap:wrap}
    <div class="ctas"><a class="btn btn-blue" href="tel:+447866618368">Call 07866&nbsp;618368</a><a class="btn btn-line" href="#enquiry">Send an enquiry</a></div>
   </div>
   <div>
-  <a class="keypad" href="tel:+447866618368" aria-label="Call Steve on 07866 618368"><span class="screen" aria-hidden="true"><span>G Force Security</span><span>07866 618368</span></span><span class="under" aria-hidden="true">Steve, Harrogate <b>Call</b></span></a>
+  <a class="keypad" href="tel:+447866618368"><span class="screen"><span>G Force Security</span><span>07866 618368</span></span><span class="under">Steve, Harrogate <b>Call</b></span></a>
   <dl class="facts">
    <dt>Based in</dt><dd>Harrogate</dd>
    <dt>Google reviews</dt><dd>4.9 from 13 reviews. <a href="#reviews">Read the reviews</a></dd>
@@ -258,10 +261,10 @@ header .wrap{flex-wrap:wrap}
   <h2 id="installs-h">Steve’s work</h2>
   <p class="sub">Photos G-Force Security has posted on its Google profile.</p>
   <div class="pics">
-   <figure class="sq"><div class="ph"><picture><source srcset="images/gforce-1.webp" type="image/webp"><img src="images/gforce-1.jpg" alt="A white alarm bell box with the G-Force Security logo, on a brick wall" width="800" height="820" loading="lazy" decoding="async"></picture></div></figure>
-   <figure><div class="ph"><picture><source srcset="images/gforce-3.webp" type="image/webp"><img src="images/gforce-3.jpg" alt="A white UNV bullet camera on a bracket, fixed to brickwork" width="800" height="600" loading="lazy" decoding="async"></picture></div></figure>
-   <figure><div class="ph"><picture><source srcset="images/gforce-2.webp" type="image/webp"><img src="images/gforce-2.jpg" alt="Two white dome cameras fixed under a roof edge" width="800" height="600" loading="lazy" decoding="async"></picture></div></figure>
-   <figure><div class="ph"><picture><source srcset="images/gforce-4.webp" type="image/webp"><img src="images/gforce-4.jpg" alt="A Texecom alarm keypad with G Force Security on its display" width="800" height="600" loading="lazy" decoding="async"></picture></div></figure>
+   <figure class="sq"><div class="ph"><picture><source srcset="images/gforce-1-400.webp 400w, images/gforce-1.webp 800w" sizes="(min-width: 900px) 400px, 50vw" type="image/webp"><img src="images/gforce-1.jpg" alt="A white alarm bell box with the G-Force Security logo, on a brick wall" width="800" height="820" loading="lazy" decoding="async"></picture></div></figure>
+   <figure><div class="ph"><picture><source srcset="images/gforce-3-400.webp 400w, images/gforce-3.webp 800w" sizes="(min-width: 900px) 400px, 50vw" type="image/webp"><img src="images/gforce-3.jpg" alt="A white UNV bullet camera on a bracket, fixed to brickwork" width="800" height="600" loading="lazy" decoding="async"></picture></div></figure>
+   <figure><div class="ph"><picture><source srcset="images/gforce-2-400.webp 400w, images/gforce-2.webp 800w" sizes="(min-width: 900px) 400px, 50vw" type="image/webp"><img src="images/gforce-2.jpg" alt="Two white dome cameras fixed under a roof edge" width="800" height="600" loading="lazy" decoding="async"></picture></div></figure>
+   <figure><div class="ph"><picture><source srcset="images/gforce-4-400.webp 400w, images/gforce-4.webp 800w" sizes="(min-width: 900px) 400px, 50vw" type="image/webp"><img src="images/gforce-4.jpg" alt="A Texecom alarm keypad with G Force Security on its display" width="800" height="600" loading="lazy" decoding="async"></picture></div></figure>
   </div>
  </div>
 </section>
@@ -345,7 +348,7 @@ header .wrap{flex-wrap:wrap}
   <p class="fine">Demo website made as a sample. Not the official website of G-Force Security and not endorsed by them. Reviews are quoted word for word from public Google reviews; rating and count as shown on Google on 6 December 2026. Steve’s description is quoted from his public Nextdoor page.</p>
  </div>
 </footer>
-<div class="callbar"><a class="btn btn-blue" href="tel:+447866618368">Call Steve</a><a class="btn btn-line" href="#enquiry">Send an enquiry</a></div>
+<div class="callbar" role="region" aria-label="Call and contact"><a class="btn btn-blue" href="tel:+447866618368">Call Steve</a><a class="btn btn-line" href="#enquiry">Send an enquiry</a></div>
 
 <script>
 (function(){
@@ -374,6 +377,7 @@ header .wrap{flex-wrap:wrap}
    el.addEventListener('blur',function(){if(el.value.trim()||wrap(el).classList.contains('bad'))show(el,check(el))});
    el.addEventListener('input',function(){if(wrap(el).classList.contains('bad')&&check(el))show(el,true)});
   });
+  var fnote=f.querySelector('.note');if(fnote)fnote.setAttribute('role','status');
   f.addEventListener('submit',function(ev){
    ev.preventDefault();
    var old=f.querySelector('.summary');if(old)old.remove();

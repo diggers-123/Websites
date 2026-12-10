@@ -204,11 +204,14 @@ header nav.pnav{grid-template-columns:repeat(auto-fit,minmax(min(100%,8em),1fr))
 .board{padding:min(clamp(1.5rem,4vw,2rem),max(24px,4vw))}
 #hours td:first-child{hyphens:auto;overflow-wrap:anywhere}
 @media(max-width:519px){header .pnav{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;white-space:normal}}
+/* Menu links glide to their section instead of jumping (off for people who ask for less motion). */
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+[id]{scroll-margin-top:1rem}
 </style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
-<div class="demo-bar"><strong>Demo website.</strong> A sample made for K Addyman Butchers to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
+<div class="demo-bar" role="region" aria-label="Demo notice"><strong>Demo website.</strong> A sample made for K Addyman Butchers to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
 <header>
  <div class="wrap">
   <a class="mark" href="#top">K. Addyman<small>Butchers, Harrogate</small></a>
@@ -314,7 +317,7 @@ header nav.pnav{grid-template-columns:repeat(auto-fit,minmax(min(100%,8em),1fr))
   <p class="fine">Demo website made as a sample. Not the official website of K Addyman Butchers and not endorsed by them. Reviews are quoted word for word from public Google reviews; rating and count as shown on Google on 6 December 2026.</p>
  </div>
 </footer>
-<div class="callbar"><a class="btn btn-blood" href="tel:+441423568744">Call the shop</a><a class="btn btn-line" href="#visit">Hours and directions</a></div>
+<div class="callbar" role="region" aria-label="Call and contact"><a class="btn btn-blood" href="tel:+441423568744">Call the shop</a><a class="btn btn-line" href="#visit">Hours and directions</a></div>
 
 <script>
 (function(){var r=document.querySelector('#hours tr[data-d="'+new Date().getDay()+'"]');if(r)r.className='today';})();
