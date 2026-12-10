@@ -1,0 +1,7 @@
+# Demo copy: asks all search engines not to crawl it.
+# At launch, replace everything below with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://YOUR-DOMAIN/sitemap.xml
+User-agent: *
+Disallow: /
