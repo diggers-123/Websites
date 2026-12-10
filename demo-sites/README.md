@@ -1,14 +1,14 @@
 # Demo sites: 5 local businesses with no website (6 Dec 2026)
 
-Spec sites for pitching. Nothing is published and no business has been contacted. Each folder has `index.html` (open it in a browser), mobile and desktop previews, and `notes.md` with the evidence, sources and placeholders.
+Spec sites for pitching. Nothing is published and no business has been contacted. Each website has its own folder. Inside it, `site/` is the code that Vercel serves, `legal/` lists the site's legal pages and what the owner still has to give, `design/` holds the design system and screenshots, and `photo-sources.md` says where each image came from. The folder's `README.md` explains it. The research notes behind each site are kept out of this repo while it is public.
 
 | Business | Where | Template | Google rating | Website evidence |
 |---|---|---|---|---|
-| [JL Plastering Services](jl-plastering-services-leeds/notes.md) (Jakub) | Cookridge, Leeds | Trades | 5.0 (38) | No site on Maps ("Add website"), none in search, guessed domains unregistered |
-| [Lupins Coffee & Cake House](lupins-knaresborough/notes.md) | 13 Castlegate, Knaresborough | Hospitality | 4.7 (194) | Same; café renamed from Number Thirteen on 1 Oct 2026 under new owner |
-| [Carol's Bonnie Dogs](carols-bonnie-dogs-knaresborough/notes.md) | 44 High St, Knaresborough | Appointment-based | 4.6 (56) | Same; bonniedogs.co.uk exists but is a disabled hosting page |
-| [K Addyman Butchers](k-addyman-butchers-harrogate/notes.md) (Keith & Sue) | 20 Commercial St, Harrogate | Small shop | 5.0 (91) | Same; Google listing is unclaimed |
-| [G-Force Security](g-force-security-harrogate/notes.md) (Steve) | Harrogate | Professional / B2B | 4.9 (13) | No site on Maps; a directory lists gforcesecurity.co.uk, which is broken (ownership unclear) |
+| [JL Plastering Services](jl-plastering-services-leeds/README.md) (Jakub) | Cookridge, Leeds | Trades | 5.0 (38) | No site on Maps ("Add website"), none in search, guessed domains unregistered |
+| [Lupins Coffee & Cake House](lupins-knaresborough/README.md) | 13 Castlegate, Knaresborough | Hospitality | 4.7 (194) | Same; café renamed from Number Thirteen on 1 Oct 2026 under new owner |
+| [Carol's Bonnie Dogs](carols-bonnie-dogs-knaresborough/README.md) | 44 High St, Knaresborough | Appointment-based | 4.6 (56) | Same; bonniedogs.co.uk exists but is a disabled hosting page |
+| [K Addyman Butchers](k-addyman-butchers-harrogate/README.md) (Keith & Sue) | 20 Commercial St, Harrogate | Small shop | 5.0 (91) | Same; Google listing is unclaimed |
+| [G-Force Security](g-force-security-harrogate/README.md) (Steve) | Harrogate | Professional / B2B | 4.9 (13) | No site on Maps; a directory lists gforcesecurity.co.uk, which is broken (ownership unclear) |
 
 ## Rules followed
 - Only facts found in public listings. No prices, accreditations, insurance, awards or "free quote" claims.
@@ -130,3 +130,34 @@ Backup of v13 in `_v13/`. Facts, quotes, numbers, placeholders, logos and photos
 - Addyman and G-Force: the fascia name, keypad screen, header and form choices now wrap under large text instead of running off the screen.
 - Figma: local variable collection "Site colours (v14)" holds every site's colour tokens (135), with CSS code syntax.
 - Skipped: slides (no presentation needed), ui-styling's shadcn/Tailwind parts (plain HTML sites), generate-design-system's suggested palettes (they'd replace the colours matched to each real shopfront), dark mode (brand colours are the look).
+
+## Vercel previews (10 Dec 2026)
+Each site is a Vercel project in the Digbyc team with Vercel Authentication on every address (only signed-in team members can view): demo-jl-plastering, demo-lupins, demo-carols-bonnie-dogs, demo-k-addyman, demo-g-force-security (all at <name>.vercel.app). Files live on the `demo-sites` branch of github.com/diggers-123/Websites under `demo-sites/`; each project's root directory is its site folder. Each folder has a vercel.json that sends `X-Robots-Tag: noindex, nofollow`, and a .vercelignore that keeps .md notes off the site. The projects are not Git-connected yet, so a push doesn't redeploy by itself.
+Fixed during testing: the privacy, review policy, accessibility and 404 pages still had the v6 design; they are now rebuilt from the current home page's head, header, footer and call bar, with their text unchanged (backup in `_v14-legal-before/`). The 404 page uses links that start with `/`, so it works at any address. Rebuild script: /tmp/ux/rebuild_sub.py (container only), rerun it after changing a home page's header or footer.
+
+## Testing round (10 Dec 2026)
+Backup of all pages from before this round: `_v15-before/`. Tested with Lighthouse (mobile), axe-core on every page at iPhone SE, Pixel 7 and desktop, a keyboard tab walk, form edge cases and a link check. Fixed: demo bar and call bar now named landmarks; Lupins logo and G-Force keypad link names match their visible text; the "Demo only" form message is announced to screen readers; smaller 400px WebP copies of the JL and G-Force gallery photos and the G-Force logo for phones; cache headers for fonts and images in each vercel.json. Menu links now scroll smoothly to their section (off when the device asks for reduced motion), which replaces the earlier no-smooth-scroll rule. Commit c2073ce on the demo-sites branch.
+
+## Version 16: legal and copyright pass (10 Dec 2026)
+Backup of every page from before this pass: `_v16-legal-before/`. Full write-up, including what only the owners or a solicitor can settle: `LEGAL-REVIEW.md`. Quotes, ratings, phone numbers and placeholders unchanged (checked by script); axe shows 0 issues on all 25 pages at 375px and 1280px.
+- **Customer photos removed** (Carol's window, Addyman shopfront); see `PHOTO-SOURCES.md`.
+- **Reviews:** each reviews section now gives the "as of" date for the rating and has a CHECK line: ask each reviewer's permission before launch (Google's own guidance says reviews belong to their authors and businesses need consent to reuse them). Review policies now say quotes are used only with permission and removed on request. JL's reviews section now links to its review policy.
+- **Lupins:** the 4.7 from 194 reviews is mostly about Number Thirteen under the previous owner, so the hero, reviews section and review policy now say so, and the rating is out of the meta description.
+- **Privacy notices:** new sections on people named in reviews (legitimate interests, removal on request) and on hosting server logs (PLACEHOLDER for the host and retention), the right to object listed, dated 10 Dec 2026.
+- **Footers:** a line saying the name, logo and photos belong to the business and the photographers and are used only to show the business this sample.
+
+## One folder per website (10 Dec 2026)
+The repo now has one folder per site:
+
+```
+demo-sites/
+  LEGAL-REVIEW.md, LEGAL-AND-LAUNCH-CHECKLIST.md, PHOTO-SOURCES.md   (all five sites)
+  <site>/
+    README.md          what the site is, its preview link, how to edit it
+    site/              the website code that Vercel serves (pages, legal pages, images, fonts, vercel.json)
+    legal/README.md    this site's legal pages and the owner's to-do list before launch
+    design/            design-system.md and desktop and mobile screenshots
+    photo-sources.md   where each logo and photo came from
+```
+
+Each Vercel project's root directory is now `demo-sites/<site>/site`. The research notes (`notes.md`) are held back from the repo while it is public, because they include home addresses and unconfirmed surnames that the sites deliberately leave out.

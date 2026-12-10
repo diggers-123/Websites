@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#262c30">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JL Plastering Services">
+<meta property="og:title" content="Privacy and cookies | JL Plastering Services">
+<meta property="og:description" content="Skimming, plasterboarding, ceilings and repairs by Jakub at JL Plastering Services, Cookridge, Leeds.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+<!-- At launch: add <link rel="canonical" href="https://YOUR-DOMAIN/">, og:url, and <meta property="og:image" content="https://YOUR-DOMAIN/images/share-1200x630.jpg"> (link preview made from the business's own photo), then set twitter:card to summary_large_image. Social sites need a full https address, so it waits for the domain. -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="robots" content="noindex, nofollow">
+<title>Privacy and cookies | JL Plastering Services (demo)</title>
+<meta name="description" content="Privacy and cookies for JL Plastering Services.">
+<style>
+/* Fonts are stored on this website (no requests to Google Fonts). Licensed under the SIL Open Font License; see fonts/OFL-*.txt */
+@font-face{font-family:'Archivo';font-style:normal;font-weight:400 700;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-b92029.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* Colours of a freshly plastered room; headings in Archivo at 125% width. */
+/* Type scale (rem): .875 1 1.125 1.375 1.75 2.25 3 4.25. Weights: 400, 700. Corner radius: 2px. */
+:root{--bead:#fbfaf8;--dry:#ecd3c4;--dry-2:#e2c1ae;--steel:#262c30;--steel-2:#535c62;--rule:#d6ccc5;
+ /* Shared roles: form states, placeholder tags, demo bar, focus. Site-specific shades below have one job each. */
+ --black:#000;--cite:#5a4a42;--demo-ink:#eee;--error:#b42318;--field-border:#8f8a86;--flag:#ffd166;--flag-ink:#111;--focus:#1d5fbf;--footer-fine:#a7afb4;--footer-ink:#d3d8db;--on-steel-muted:#c9cfd2;--placeholder:#6b6560;--success:#2e7d4f;--success-bg:#f1f8f3;--success-ink:#1c4b30;--white:#fff}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.125rem/1.6 "Archivo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-stretch:100%;color:var(--steel);background:var(--bead)}
+h1,h2,h3{font-weight:700;font-stretch:125%;line-height:1.05;margin:0 0 .5em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3.6vw,2.25rem)}
+h3{font-size:1.125rem;line-height:1.3;margin:0 0 .3em}
+p{margin:0 0 1em;text-wrap:pretty}
+a{color:var(--steel);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+.nb{white-space:nowrap}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+.demo-bar{background:var(--black);color:var(--demo-ink);font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:.5rem 1rem}
+.demo-bar strong{color:var(--flag)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.85rem 1.35rem;font:700 1rem/1.1 "Archivo",sans-serif;font-stretch:110%;text-decoration:none;border:2px solid transparent;border-radius:2px;cursor:pointer}
+.btn-steel{background:var(--steel);color:var(--white)}.btn-steel:hover{background:var(--black)}
+.btn-line{border-color:var(--steel);color:var(--steel);background:transparent}.btn-line:hover{background:var(--steel);color:var(--white)}
+header{background:var(--bead)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0 .25rem}
+.mark{text-decoration:none;color:var(--steel);line-height:1.2}
+.mark b{display:block;font-size:1.375rem;font-stretch:125%}
+.mark small{font-size:.875rem;color:var(--steel-2)}
+.hphone{text-align:right;line-height:1.2;font-size:.875rem;color:var(--steel-2);margin:0}
+.hphone a{display:block;font-size:1.375rem;font-weight:700;font-stretch:110%;color:var(--steel);text-decoration:none}
+@media(max-width:639px){.hphone{display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--dry)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(40rem,82vh)}}
+.hero-text{padding:clamp(2.5rem,6vw,4.5rem) clamp(1.25rem,5vw,4rem) clamp(2.5rem,5vw,3.5rem) max(1.25rem,calc((100vw - 1160px)/2));display:flex;flex-direction:column;justify-content:center}
+.hero h1.where{font-size:1rem;font-weight:700;font-stretch:100%;line-height:1.4;margin:0 0 1.5rem}
+.hero blockquote{margin:0 0 2rem}
+.hero blockquote p{font-size:clamp(2.25rem,5.6vw,4.25rem);font-weight:700;font-stretch:125%;line-height:.98;margin:0 0 .9rem;text-indent:-.45em}
+.hero cite{font-style:normal;font-size:1rem;color:var(--steel-2)}
+.hero .lede{max-width:30rem}
+.rating{font-size:1rem;color:var(--steel-2)}
+.rating b{color:var(--steel)}
+.ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 0}
+.hero figure{margin:0;position:relative;min-height:18rem;background:var(--dry-2)}
+.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hero figcaption{position:absolute;left:0;bottom:0;background:var(--bead);font-size:.875rem;padding:.45rem .8rem;max-width:90%;color:var(--steel)}
+@media(max-width:899px){.hero figure{aspect-ratio:4/3;min-height:0}}
+.work{padding:clamp(3rem,7vw,5rem) 0 clamp(2.5rem,6vw,4rem)}
+.work-head{margin-bottom:1.75rem}
+.work-head h2{margin:0 0 .5rem}
+.work-head p{margin:0;font-size:1rem;color:var(--steel-2);max-width:32rem}
+.gallery{display:grid;gap:1.25rem 1rem;grid-template-columns:1fr 1fr}
+.frame.wide{aspect-ratio:4/3}
+/* Portrait shots run two rows tall and the landscape shots stack beside them, so no photo is cropped to a shape it wasn't taken in. */
+@media(min-width:900px){.gallery{grid-template-columns:repeat(3,1fr);gap:1rem}.gallery figure:nth-child(-n+2){grid-row:span 2}.gallery figure:nth-child(-n+2) .frame{aspect-ratio:auto;height:100%}}
+figure{margin:0}
+.frame{aspect-ratio:3/4;position:relative;overflow:hidden;background:var(--dry-2)}
+.frame img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+figcaption{font-size:.875rem;color:var(--steel-2);padding-top:.5rem;line-height:1.45}
+.tag{display:inline-block;font:700 .75rem/1 system-ui,sans-serif;background:var(--flag);color:var(--flag-ink);padding:.3rem .45rem;border-radius:2px;margin-right:.4rem;vertical-align:middle}
+.traits{background:var(--steel);color:var(--white);padding:clamp(2.5rem,6vw,3.5rem) 0}
+.traits .wrap{display:grid;gap:1.75rem}
+@media(min-width:760px){.traits .wrap{grid-template-columns:repeat(3,1fr);gap:2.5rem}}
+.traits b{display:block;font-size:1.75rem;font-stretch:125%;line-height:1.05;margin-bottom:.5rem}
+.traits small{font-size:1rem;color:var(--on-steel-muted)}
+.services{padding:clamp(3rem,7vw,5rem) 0}
+.services .wrap{display:grid;gap:2rem 4rem}
+@media(min-width:900px){.services .wrap{grid-template-columns:4fr 8fr}}
+.services .side p{color:var(--steel-2)}
+.svc{list-style:none;padding:0;margin:0;display:grid;gap:1.75rem 2.5rem}
+@media(min-width:640px){.svc{grid-template-columns:1fr 1fr}}
+.svc p{margin:0;color:var(--steel-2);font-size:1rem}
+.reviews{padding:clamp(3rem,7vw,5rem) 0;background:var(--dry)}
+.reviews .intro{max-width:40rem}
+.feature{margin:2.25rem 0 2.75rem;max-width:52rem}
+.feature p{font-size:clamp(1.75rem,3.4vw,2.25rem);font-weight:700;font-stretch:125%;line-height:1.12;margin:0 0 .6rem;text-indent:-.45em}
+.feature cite,.rv cite{font-style:normal;font-size:1rem;color:var(--cite)}
+.rv{columns:1;column-gap:2.5rem}
+@media(min-width:700px){.rv{columns:2}}
+@media(min-width:1000px){.rv{columns:3}}
+.rv blockquote{margin:0 0 2rem;break-inside:avoid}
+.rv p{margin:0 0 .4rem;font-size:1.125rem}
+.quote{padding:clamp(3rem,7vw,5rem) 0}
+.split{display:grid;gap:3rem}
+@media(min-width:900px){.split{grid-template-columns:5fr 6fr}}
+.areas{margin:1rem 0;font-size:1.375rem;font-weight:700;font-stretch:125%;line-height:1.2}
+.contact{margin:1.75rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:0 1.5rem}
+.contact dt,.contact dd{margin:0;padding:.55rem 0;border-bottom:1px solid var(--rule)}
+.contact dt{font-weight:700}
+.note{font-size:.875rem;color:var(--steel-2);margin:.75rem 0 0}
+form{border:2px solid var(--steel);padding:clamp(1.25rem,4vw,2rem);background:var(--white);border-radius:2px}
+form h3{font-size:1.75rem;margin-bottom:1rem}
+label{display:block;font-weight:700;font-size:1rem;margin-bottom:1rem}
+input,select,textarea{display:block;width:100%;margin-top:.35rem;padding:.7rem .8rem;font:400 1rem/1.4 "Archivo",sans-serif;color:var(--steel);border:1px solid var(--field-border);border-radius:2px;background:var(--bead)}
+input::placeholder,textarea::placeholder{color:var(--placeholder)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--steel);outline-offset:1px;border-color:var(--steel)}
+.row{display:grid;gap:0 1rem}@media(min-width:560px){.row{grid-template-columns:1fr 1fr}}
+fieldset{border:0;padding:0;margin:0 0 1rem}
+legend{font-weight:700;font-size:1rem;padding:0}
+.size{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.4rem}
+.size label{margin:0;font-weight:400;border:1px solid var(--field-border);border-radius:2px;padding:.6rem .7rem;display:flex;gap:.5rem;align-items:center;cursor:pointer}
+.size label:has(input:checked){background:var(--dry);border-color:var(--steel)}
+.size input{width:auto;margin:0;min-height:0;accent-color:var(--steel)}
+footer{background:var(--steel);color:var(--footer-ink);padding:2.5rem 0 6rem;font-size:1rem}
+footer a{color:var(--white)}
+footer .fine{font-size:.875rem;color:var(--footer-fine);max-width:60rem}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1.4fr 1fr;gap:.5rem;padding:.6rem;padding-bottom:calc(.6rem + env(safe-area-inset-bottom));background:var(--bead);border-top:1px solid var(--rule);z-index:40}
+@media(min-width:900px){.callbar{display:none}footer{padding-bottom:2.5rem}}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+a,button,input,select,textarea,summary{min-height:44px}
+a:not(.btn){min-height:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:1rem;top:1rem;z-index:100;background:var(--white);color:var(--black);padding:.75rem 1rem;border:2px solid var(--black)}
+header .pnav{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 1.75rem;white-space:nowrap;padding:0 0 .25rem;font-size:1rem}
+@media(max-width:639px){header .pnav{gap:0 1.1rem;font-size:.875rem}}
+.pnav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none;border-bottom:2px solid transparent}
+.pnav a:hover{border-bottom-color:currentColor}
+.err{display:block;color:var(--error);font-weight:700;font-size:.875rem;margin-top:.25rem}
+.bad>input,.bad>select,.bad>textarea{border-color:var(--error)!important;box-shadow:inset 3px 0 0 var(--error)}
+.bad .size{border:2px solid var(--error);padding:.4rem}
+.ok>input,.ok>select{border-color:var(--success)!important}
+.summary{border:3px solid var(--error);padding:1rem 1.25rem;margin:0 0 1.25rem;background:var(--white)}
+.summary h4{margin:0 0 .5rem;font-size:1.125rem}
+.summary ul{margin:0;padding-left:1.1rem}
+.summary a{color:var(--error);font-weight:700}
+.sent{border-left:4px solid var(--success);padding:.5rem .75rem;background:var(--success-bg);color:var(--success-ink)}
+.follow{margin:0 0 .25rem;font-size:1rem}
+.legal{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin:0 0 1rem;font-size:1rem}
+.legal a{display:inline-flex;align-items:center;min-height:44px}
+.biz{font-size:.875rem;max-width:60rem}
+.pn{font-size:.875rem;margin:.5rem 0 0}
+
+
+a[href],button,summary,select,label[for],label:has(>input[type=radio]),label:has(>input[type=checkbox]),input[type=radio],input[type=checkbox]{cursor:pointer}
+:disabled{cursor:not-allowed}
+/* UI/UX Pro Max pass. Pressed buttons darken instead of moving, so nothing jitters. */
+.btn:active{filter:brightness(.88)}
+a,button,summary,select,input,textarea,label{touch-action:manipulation}
+a,.btn,button{transition:background-color .15s ease-out,color .15s ease-out,border-color .15s ease-out,filter .15s ease-out}
+html{color-scheme:light}
+/* WebP copies of every photo with the JPEG/PNG as fallback; picture adds no box of its own. */
+picture{display:contents}
+/* Large text settings: long words wrap instead of pushing the page sideways, and grid and flex children may shrink. */
+h1,h2,h3,p,li,dd,dt,blockquote,cite,a,.btn{overflow-wrap:break-word}
+h1,h2{hyphens:auto}
+main *,header *,footer *{min-width:0}
+.btn{white-space:normal;max-width:100%;text-align:center}
+.tag{white-space:normal;max-width:100%}
+.callbar>*{min-width:0}
+dd,dd a{overflow-wrap:anywhere}
+/* Keep a focused field clear of the fixed call bar on phones. */
+@media(max-width:899px){html{scroll-padding-bottom:5.5rem}}
+/* Tap areas of at least 44px for phone links that stand on their own line. */
+header a[href^="tel:"]{display:flex;align-items:center;justify-content:flex-end;min-height:44px}
+.contact dd a,.more a{display:inline-block;padding:.65rem 0}
+@media(max-width:519px){header .pnav{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;white-space:normal}}
+.contact dd{font-variant-numeric:tabular-nums}
+
+/* Pages other than the home page: long-form text column. */
+.doc{padding:clamp(2.5rem,6vw,4rem) 0 clamp(3rem,7vw,5rem)}
+.doc .col{max-width:44rem}
+.doc h1{font-size:clamp(2.25rem,5vw,3rem);line-height:1.1;margin:0 0 .75rem}
+.doc h2{font-size:1.5rem;line-height:1.25;margin:2.25rem 0 .5rem}
+.doc .updated{font-size:1rem;color:var(--steel-2)}
+.doc ul{padding-left:1.2rem}.doc li{margin:.35rem 0}
+.doc .callout{border-left:4px solid currentColor;padding:.25rem 0 .25rem 1rem;margin:1.5rem 0}
+/* Menu links glide to their section instead of jumping (off for people who ask for less motion). */
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+[id]{scroll-margin-top:1rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<div class="demo-bar" role="region" aria-label="Demo notice"><strong>Demo website.</strong> A sample made for JL Plastering Services to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
+
+<header>
+ <div class="wrap">
+  <a class="mark" href="index.html"><b>JL Plastering Services</b><small>Plasterer, Cookridge, Leeds</small></a>
+  <p class="hphone" style="margin:0">Call or text Jakub<a href="tel:+447834996664">07834&nbsp;996664</a></p>
+ </div>
+ <nav class="wrap pnav" aria-label="On this page"><a href="index.html#work">Recent work</a><a href="index.html#services">Services</a><a href="index.html#reviews">Reviews</a><a href="index.html#quote">Get a quote</a></nav>
+</header>
+
+<main id="top" tabindex="-1">
+<section class="doc"><div class="wrap"><div class="col">
+<h1>Privacy and cookies</h1>
+<p class="updated">Last updated 10 December 2026. <span class="tag">CHECK</span>The owner must review this notice before launch.</p>
+<p>This notice explains what personal information JL Plastering Services collects, why, and what your rights are. We have kept it short and plain.</p>
+<h2>Who we are</h2>
+<p>JL Plastering Services is the trading name of <span class="tag">PLACEHOLDER</span>Jakub’s full legal name, a sole trader <span class="tag">CHECK</span>. We are the “controller” for your information.</p>
+<p>Address: <span class="tag">PLACEHOLDER</span>Business address, Cookridge, Leeds <span class="nb">LS16</span><br>Phone: <a href="tel:+447834996664">07834&nbsp;996664</a><br>Email: <span class="tag">PLACEHOLDER</span></p>
+<h2>What we collect</h2>
+<p>If you use the form on this website, we collect your name, phone number, postcode, the type and size of job, and anything else you choose to tell us. If you phone, text, email or message us, we get your number or address and whatever you tell us.</p>
+<h2>Why we use it, and our lawful basis</h2>
+<p>We use your details to reply to your enquiry, arrange a visit and give you a quote, and if you go ahead, to do the work and keep records of it.</p>
+<ul>
+<li><b>Replying to you and quoting:</b> you asked us to, so the lawful basis is taking steps at your request before a contract (UK GDPR Article 6(1)(b)).</li>
+<li><b>Doing the work:</b> performing our contract with you (Article 6(1)(b)).</li>
+<li><b>Invoices and accounts:</b> we must keep these by law for tax (Article 6(1)(c)).</li>
+</ul>
+<p>We never sell your details, and we do not use them for marketing unless you ask us to.</p>
+<h2>People named in our reviews</h2>
+<p>The reviews on this website show each reviewer’s name as it appears on Google, with a short quote from their public review. We show them so visitors can see what customers say about us, which is our legitimate interest (UK GDPR Article 6(1)(f)). If you wrote one of these reviews and would like your name or words taken off this website, contact us and we will remove them.</p>
+<h2>When you visit this website</h2>
+<p>Like any website, ours is run by a hosting company whose servers record technical details of each visit, such as your IP address, browser and the page you asked for. These records keep the website working and secure, which is our legitimate interest (Article 6(1)(f)). They are not used to identify you or for advertising. <span class="tag">PLACEHOLDER</span>Name of the hosting company and how long it keeps these records.</p>
+<h2>Who we share it with</h2>
+<p>Only the services we need to run the business: <span class="tag">PLACEHOLDER</span>the email and website hosting providers, and an accountant for invoices. They may only use it on our instructions. We will share it with others only if the law requires it.</p>
+<h2>Where it is stored</h2>
+<p><span class="tag">PLACEHOLDER</span>Where the email and website services store data, for example in the UK or EEA.</p>
+<h2>How long we keep it</h2>
+<p><span class="tag">PLACEHOLDER</span>How long enquiries are kept if no work goes ahead, for example 12 months. Invoices and business records are kept for as long as tax law requires.</p>
+<h2>Your rights</h2>
+<p>You can ask us to:</p>
+<ul><li>see a copy of the information we hold about you</li><li>correct it if it is wrong</li><li>delete it</li><li>object to how we use it, or limit it</li><li>give it to you in a format you can move to someone else</li></ul>
+<p>To ask, phone <a href="tel:+447834996664">07834&nbsp;996664</a> or email <span class="tag">PLACEHOLDER</span>. It is free, and we will reply within one month.</p>
+<h2>How to complain</h2>
+<p>Please tell us first and we will try to put it right. You can also complain to the Information Commissioner’s Office (ICO) at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk/make-a-complaint</a> or on 0303 123 1113.</p>
+<h2 id="cookies">Cookies</h2>
+<p>This website does not use cookies, analytics or any other tracking, so there is no cookie banner.</p>
+<p>The fonts are stored on this website, so loading a page does not send your details to Google Fonts or anyone else. Links to Google Maps and Facebook take you to those websites, which have their own privacy and cookie policies.</p>
+<p><span class="tag">CHECK</span>If analytics or embedded maps are ever added, update this section first.</p>
+</div></div></section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p><strong>JL Plastering Services</strong>, plasterer in Cookridge, Leeds. Call or text <a href="tel:+447834996664">07834&nbsp;996664</a>.</p>
+  <p class="follow">See Jakub’s latest jobs on <a href="https://www.facebook.com/p/JL-Plastering-Services-61577772726005/">Facebook</a>.</p>
+  <nav class="legal" aria-label="Legal"><a href="privacy.html">Privacy and cookies</a><a href="review-policy.html">Review policy</a><a href="accessibility.html">Accessibility</a></nav>
+  <p class="biz">JL Plastering Services is the trading name of <span class="tag">PLACEHOLDER</span>Jakub’s full legal name, a sole trader <span class="tag">CHECK</span>. Address: <span class="tag">PLACEHOLDER</span>Business address, Cookridge, Leeds <span class="nb">LS16</span>. Phone: <a href="tel:+447834996664">07834&nbsp;996664</a>. Email: <span class="tag">PLACEHOLDER</span>. VAT number: <span class="tag">PLACEHOLDER</span>only if VAT-registered.</p>
+  <p class="fine">Demo website made as a sample. Not the official website of JL Plastering Services and not endorsed by them. The name and photos belong to JL Plastering Services and the people who took the photos, and are used here only to show JL Plastering Services this sample. Reviews are quoted word for word from public Google reviews; rating and count as shown on Google on 6 December 2026.</p>
+ </div>
+</footer>
+<div class="callbar" role="region" aria-label="Call and contact"><a class="btn btn-steel" href="tel:+447834996664">Call Jakub</a><a class="btn btn-line" href="index.html#quote">Get a quote</a></div>
+</body>
+</html>

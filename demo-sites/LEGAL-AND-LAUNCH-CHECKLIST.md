@@ -44,3 +44,6 @@
 5. **Owner review:** have the owner read and approve the privacy notice and review policy. They make legal statements in the owner's name.
 
 This is general information, not legal advice.
+
+## Added 10 December 2026 (version 16)
+See `LEGAL-REVIEW.md` for the full list. New owner items: written permission from each quoted reviewer, written OK for every photo and logo, the hosting company and log retention for the privacy notice, and (Lupins) Chris's OK on how the Number Thirteen-era rating is described.
