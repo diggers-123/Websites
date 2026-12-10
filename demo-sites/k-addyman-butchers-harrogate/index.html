@@ -114,7 +114,7 @@ nav{display:none;gap:1.5rem;font-size:1rem}nav a{color:var(--black);text-decorat
 .shop{margin:0}.shop figcaption{font-size:.875rem;color:var(--muted);padding-top:.5rem}
 .frame.ph{padding:0;border-color:transparent}
 /* The shop photo is portrait; showing it whole keeps the awning and the chalkboards in view. */
-.shop .frame.ph{aspect-ratio:4/5;max-width:30rem}
+.shop .frame.ph,.shop .frame.shopph{aspect-ratio:4/5;max-width:30rem}
 .ph{position:relative;overflow:hidden}.ph img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .frame{aspect-ratio:4/3;border:1px solid var(--frame-border);background:var(--paper);display:grid;place-items:center;text-align:center;padding:2rem;color:var(--muted);font-size:.875rem}
 .ks blockquote{margin:1.5rem 0;font:700 1.375rem/1.35 "Zilla Slab",Georgia,serif;text-indent:-.4em}
@@ -255,7 +255,7 @@ header nav.pnav{grid-template-columns:repeat(auto-fit,minmax(min(100%,8em),1fr))
 
 <section id="keith-sue" class="ks">
  <div class="wrap">
-  <figure class="shop"><div class="frame ph"><picture><source srcset="images/addyman-front.webp" type="image/webp"><img src="images/addyman-front.jpg" alt="The K. Addyman shop front: a blue High Class Butcher sign, a red and white striped awning and chalkboards outside" width="800" height="1000" loading="lazy" decoding="async"></picture></div></figure>
+ <figure class="shop"><div class="frame shopph" role="img" aria-label="Photo placeholder"><span><span class="tag">PLACEHOLDER</span><br><br>A photo of the shop, or of Keith and Sue at the counter, from them.</span></div></figure>
   <div>
    <h2>Keith and Sue</h2>
    <p>A husband-and-wife team behind the counter on Commercial Street.</p>
@@ -269,7 +269,8 @@ header nav.pnav{grid-template-columns:repeat(auto-fit,minmax(min(100%,8em),1fr))
 <section id="reviews" class="reviews">
  <div class="wrap">
   <h2>5.0 from 91 reviews</h2>
-  <p class="sub">A selection of Google reviews, quoted word for word. Read all 91, good and bad, <a href="https://www.google.com/maps/search/?api=1&amp;query=K+Addyman+Butchers+20+Commercial+St+Harrogate+HG1+1TY">on Google</a>. <a href="review-policy.html">How we show reviews</a>.</p>
+  <p class="sub">A selection of Google reviews, quoted word for word. Read all 91, good and bad, <a href="https://www.google.com/maps/search/?api=1&amp;query=K+Addyman+Butchers+20+Commercial+St+Harrogate+HG1+1TY">on Google</a>. <a href="review-policy.html">How we show reviews</a>. Rating as of 6 December 2026.</p>
+  <p class="sub"><span class="tag">CHECK</span>Before launch, ask each reviewer’s permission to quote them, for example by replying to their review on Google. Google says a review belongs to the person who wrote it.</p>
   <div class="rv">
    <blockquote><p>“Keith and Sue are amazing the best butcher in Harrogate, I have been going to them for over 20 years never let me down”</p><cite>Kay Bailes</cite></blockquote>
    <blockquote><p>“Great traditional butchers shop, with fantastic home made pork pies.”</p><cite>Andrew M Drake</cite></blockquote>
@@ -314,7 +315,7 @@ header nav.pnav{grid-template-columns:repeat(auto-fit,minmax(min(100%,8em),1fr))
   <p class="follow">Find K. Addyman on <a href="https://www.facebook.com/kaddyman.butchers">Facebook</a>.</p>
   <nav class="legal" aria-label="Legal"><a href="privacy.html">Privacy and cookies</a><a href="review-policy.html">Review policy</a><a href="accessibility.html">Accessibility</a></nav>
   <p class="biz">K Addyman Butchers is run by <span class="tag">PLACEHOLDER</span>the owners’ full legal names, and whether they trade as a sole trader or partnership. Address: 20 Commercial Street, Harrogate <span class="nb">HG1 1TY</span>. Phone: <a href="tel:+441423568744">01423&nbsp;568744</a>. Email: <span class="tag">PLACEHOLDER</span>. VAT number: <span class="tag">PLACEHOLDER</span>only if VAT-registered.</p>
-  <p class="fine">Demo website made as a sample. Not the official website of K Addyman Butchers and not endorsed by them. Reviews are quoted word for word from public Google reviews; rating and count as shown on Google on 6 December 2026.</p>
+  <p class="fine">Demo website made as a sample. Not the official website of K Addyman Butchers and not endorsed by them. The name and shop sign belong to K Addyman Butchers, and are used here only to show K Addyman Butchers this sample. Reviews are quoted word for word from public Google reviews; rating and count as shown on Google on 6 December 2026.</p>
  </div>
 </footer>
 <div class="callbar" role="region" aria-label="Call and contact"><a class="btn btn-blood" href="tel:+441423568744">Call the shop</a><a class="btn btn-line" href="#visit">Hours and directions</a></div>

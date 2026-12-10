@@ -38,3 +38,10 @@ None of the five came up on Trustpilot or Checkatrade in a search on 8 December 
 ## Version 9 (10 Dec 2026)
 Captions are no longer shown on the pages, so this file is now the only record of dates and who posted each photo. Before launch, ask any customer whose photo is used whether they want a credit (this applies to Cath's window photo and Andrew Laycock's Addyman shopfront).
 Carol's circle images (`carols-groom-2-round.jpg`, `carols-groom-3-round.jpg`, `carols-window-round.jpg`) are square crops of the files above. The two groom crops have a little plain wall added above the dog, blurred from the photo's own top edge, so the head is not clipped by the circle.
+
+## Version 16, legal pass (10 Dec 2026)
+- **Taken off the sites until permission is given:** the two customer photos, `carols-window*.jpg/.webp` (Cath) and `addyman-front.jpg/.webp` (Andrew Laycock). Copyright in a photo belongs to whoever took it, so neither the business nor we can use these without that person's OK. Copies are kept in `_v16-legal-before/` to put back once permission is in writing.
+- Carol's third hero circle is now the business's own logo on a light grey circle (`images/carols-logo-round.jpg/.webp`, made from `carols-logo.png`).
+- Addyman's "Keith and Sue" photo is now a marked PLACEHOLDER slot. Addyman's link-preview image (`share-1200x630.jpg`) no longer includes the customer photo.
+- `carols-groom-1.jpg` was removed from the site folder: it wasn't used on any page and its source isn't recorded above.
+- Every remaining photo and logo was posted by the business itself. They still belong to the business, so the owner's OK is needed before launch.
