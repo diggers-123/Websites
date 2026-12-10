@@ -2,6 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f3fae">
 <meta property="og:type" content="website">
@@ -10,7 +11,7 @@
 <meta property="og:description" content="Intruder alarms and CCTV for homes and businesses in Harrogate: design, installation, maintenance and repairs.">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary">
-<!-- At launch: add <link rel="canonical" href="https://YOUR-DOMAIN/">, og:url, and og:image (a 1200x630 photo of the business). -->
+<!-- At launch: add <link rel="canonical" href="https://YOUR-DOMAIN/">, og:url, and <meta property="og:image" content="https://YOUR-DOMAIN/images/share-1200x630.jpg"> (link preview made from the business's own photo), then set twitter:card to summary_large_image. Social sites need a full https address, so it waits for the domain. -->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="robots" content="noindex, nofollow">
@@ -22,10 +23,15 @@
 @font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/public-sans-e769ef.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: 'Source Serif 4'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/source-serif-4-30ad55.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 /* Type scale (rem): .875 1 1.125 1.25 1.5 1.875 2.25 3. Weights: 400, 600. Corner radius: 2px everywhere. */
-:root{--ink:#14212e;--muted:#4f5d6b;--rule:#d8dee5;--soft:#f5f6f8;--blue:#1f3fae;--blue-dk:#172f84;--red:#c8312b;--gold:#9a8136}
+@font-face{font-family:'VT323';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/vt323-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F}
+/* VT323 is only for the keypad display, copied from the Texecom keypad in Steve's photo. */
+:root{--ink:#14212e;--muted:#4f5d6b;--rule:#d8dee5;--soft:#f5f6f8;--blue:#1f3fae;--blue-dk:#172f84;--red:#c8312b;--gold:#9a8136;
+ /* Shared roles: form states, placeholder tags, demo bar, focus. Site-specific shades below have one job each. */
+ --black:#000;--blue-tint:#eef3f9;--demo-ink:#eee;--error:#b42318;--field-border:#9aa6b2;--flag:#ffd166;--flag-ink:#111;--focus:#1d5fbf;--footer-ink:#c4ccd5;--keypad:#d8dde3;--keypad-edge:#9aa3ae;--keypad-ink:#2a3542;--lcd:#2346e8;--lcd-edge:#142c9e;--lcd-ink:#dfe8ff;--success:#2e7d4f;--success-bg:#f1f8f3;--success-ink:#1c4b30;--white:#fff}
+:focus-visible{outline-color:var(--focus)}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;font:400 1.125rem/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff}
+body{margin:0;font:400 1.125rem/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--white)}
 h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em;text-wrap:balance}
 h2{font-size:clamp(1.875rem,4vw,2.25rem)}
 h3{font-size:1.25rem;margin:0 0 .25em}
@@ -33,13 +39,12 @@ p{margin:0 0 1em;text-wrap:pretty}
 a{color:var(--blue);text-underline-offset:.15em}
 .nb{white-space:nowrap}
 .wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
-.demo-bar{background:#000;color:#eee;font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:.5rem 1rem}
-.demo-bar strong{color:#ffd166}
-.tag{display:inline-block;font:700 .75rem/1 system-ui,sans-serif;background:#ffd166;color:#111;padding:.3rem .45rem;border-radius:2px;margin-right:.4rem;vertical-align:middle}
+.demo-bar{background:var(--black);color:var(--demo-ink);font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:.5rem 1rem}
+.demo-bar strong{color:var(--flag)}
+.tag{display:inline-block;font:700 .75rem/1 system-ui,sans-serif;background:var(--flag);color:var(--flag-ink);padding:.3rem .45rem;border-radius:2px;margin-right:.4rem;vertical-align:middle}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.3rem;font:600 1rem/1.1 "Public Sans",sans-serif;text-decoration:none;border:2px solid var(--blue);border-radius:2px;cursor:pointer}
-.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:var(--blue-dk);border-color:var(--blue-dk)}
-.btn-line{background:#fff;color:var(--blue)}.btn-line:hover{background:#eef3f9}
-/* letterhead */
+.btn-blue{background:var(--blue);color:var(--white)}.btn-blue:hover{background:var(--blue-dk);border-color:var(--blue-dk)}
+.btn-line{background:var(--white);color:var(--blue)}.btn-line:hover{background:var(--blue-tint)}
 header .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;padding:1.75rem 0 1rem;border-bottom:3px double var(--ink)}
 .name{text-decoration:none;color:var(--ink);line-height:1.1;display:flex;align-items:center;gap:.9rem}
 .name img{display:block;height:68px;width:auto}
@@ -49,18 +54,23 @@ header .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap
 .lh{margin:0;text-align:right;font-size:.875rem;line-height:1.5;color:var(--muted)}
 .lh a{color:var(--ink);font-weight:600;font-size:1.125rem;text-decoration:none}
 @media(max-width:639px){.lh{display:none}}
-/* hero */
 .hero{padding:clamp(2.5rem,7vw,4.5rem) 0 clamp(3rem,7vw,4.5rem)}
 .hero .wrap{display:grid;gap:2.5rem}
-@media(min-width:900px){.hero .wrap{grid-template-columns:2fr 1fr;gap:4rem}}
-.hero h1{font-size:clamp(2.25rem,5vw,3rem);line-height:1.1;margin-bottom:1.25rem}
+@media(min-width:900px){.hero .wrap{grid-template-columns:7fr 4fr;gap:4.5rem;align-items:start}}
+.hero h1{font-size:clamp(2.25rem,5vw,3.25rem);line-height:1.1;margin-bottom:1.25rem}
 .lead{font-size:1.25rem;color:var(--muted);max-width:36rem}
 .ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.keypad{display:block;text-decoration:none;background:var(--keypad);border:1px solid var(--keypad-edge);border-radius:6px;padding:14px 14px 16px;margin:0 0 1.75rem}
+.keypad .screen{display:block;background:var(--lcd);color:var(--lcd-ink);border-radius:3px;padding:.55rem .85rem .6rem;font:400 1.875rem/1.05 'VT323',ui-monospace,monospace;box-shadow:inset 0 0 0 2px var(--lcd-edge)}
+.keypad .screen span{display:block;white-space:nowrap}
+.keypad .under{display:flex;justify-content:space-between;align-items:center;font:600 .875rem/1.2 "Public Sans",sans-serif;color:var(--keypad-ink);padding-top:.6rem}
+.keypad .under b{background:var(--blue);color:var(--white);border-radius:3px;padding:.35rem .6rem}
+.keypad:hover .under b{background:var(--blue-dk)}
+.keypad:focus-visible{outline-offset:4px}
 .facts{margin:0;font-size:1rem;border-top:1px solid var(--ink)}
 .facts dt{font-weight:600;padding-top:.75rem}
 .facts dd{margin:0 0 .75rem;padding-bottom:.75rem;border-bottom:1px solid var(--rule);color:var(--muted)}
 .facts dd a{font-weight:600}
-/* services */
 .services{padding:clamp(3rem,7vw,4.5rem) 0;border-top:1px solid var(--rule)}
 .services .wrap{display:grid;gap:2rem 4rem}
 @media(min-width:900px){.services .wrap{grid-template-columns:1fr 2fr}}
@@ -74,11 +84,11 @@ header .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap
 @media(min-width:900px){.owner{grid-column:2}}
 .owner p{font:600 1.25rem/1.5 "Source Serif 4",Georgia,serif;margin:0 0 .4rem}
 .owner cite{font-style:normal;font-size:.875rem;color:var(--muted)}
-/* homes + business */
 .installs{padding:0 0 clamp(3rem,7vw,4.5rem)}
 .installs .sub{color:var(--muted)}
 .pics{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
-@media(min-width:900px){.pics{grid-template-columns:repeat(4,1fr)}}
+/* On wide screens the four photos sit in one row at their own shapes, uncropped, the same height. */
+@media(min-width:900px){.pics{display:flex}.pics figure{flex:1.333 1 0}.pics figure.sq{flex:.976 1 0}.pics figure .ph{aspect-ratio:4/3}.pics figure.sq .ph{aspect-ratio:800/820}}
 .pics figure{margin:0}
 .pics .ph{aspect-ratio:1/1;background:var(--soft)}
 .pics figcaption{font-size:.875rem;color:var(--muted);padding-top:.4rem}
@@ -92,60 +102,90 @@ header .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap
 .two blockquote{margin:0;font-size:1rem;color:var(--ink)}
 .two cite{display:block;font-style:normal;font-size:.875rem;color:var(--muted);margin-top:.35rem}
 .note{font-size:.875rem;color:var(--muted)}
-/* reviews */
 .reviews{padding:clamp(3rem,7vw,4.5rem) 0}
 .rv{display:grid;gap:0 3rem;margin-top:1.5rem;border-top:1px solid var(--ink)}
 @media(min-width:760px){.rv{grid-template-columns:1fr 1fr}}
 .rv blockquote{margin:0;padding:1.1rem 0;border-bottom:1px solid var(--rule)}
 .rv p{margin:0 0 .4rem;font-size:1rem}
 .rv cite{font-style:normal;font-weight:600;font-size:.875rem;color:var(--muted)}
-/* enquiry */
 .enq{padding:clamp(3rem,7vw,4.5rem) 0;border-top:3px double var(--ink)}
 .enq .wrap{display:grid;gap:2.5rem}
 @media(min-width:900px){.enq .wrap{grid-template-columns:1fr 1.4fr;gap:4rem}}
 form{border:1px solid var(--ink);border-radius:2px;padding:clamp(1.25rem,4vw,1.75rem)}
 label{display:block;font-weight:600;font-size:1rem;margin-bottom:1rem}
-input,select,textarea{display:block;width:100%;margin-top:.35rem;padding:.7rem .8rem;font:400 1rem/1.4 "Public Sans",sans-serif;color:var(--ink);border:1px solid #9aa6b2;border-radius:2px;background:#fff}
+input,select,textarea{display:block;width:100%;margin-top:.35rem;padding:.7rem .8rem;font:400 1rem/1.4 "Public Sans",sans-serif;color:var(--ink);border:1px solid var(--field-border);border-radius:2px;background:var(--white)}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
 .grid2{display:grid;gap:0 1rem}@media(min-width:560px){.grid2{grid-template-columns:1fr 1fr}}
 fieldset{border:0;padding:0;margin:0 0 1rem}
 legend{font-weight:600;font-size:1rem;padding:0}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.4rem}
-.seg label{margin:0;font-weight:400;border:1px solid #9aa6b2;border-radius:2px;padding:.6rem .7rem;display:flex;gap:.5rem;align-items:center;cursor:pointer}
+.seg label{margin:0;font-weight:400;border:1px solid var(--field-border);border-radius:2px;padding:.6rem .7rem;display:flex;gap:.5rem;align-items:center;cursor:pointer}
 .seg input{width:auto;margin:0}
-footer{background:var(--ink);color:#c4ccd5;padding:2.5rem 0 6rem;font-size:1rem}
-footer a{color:#fff}
-footer .fine{font-size:.875rem;color:#9aa6b2;max-width:60rem}
-.callbar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem;background:#fff;border-top:1px solid var(--rule);z-index:40}
+footer{background:var(--ink);color:var(--footer-ink);padding:2.5rem 0 6rem;font-size:1rem}
+footer a{color:var(--white)}
+footer .fine{font-size:.875rem;color:var(--field-border);max-width:60rem}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem;background:var(--white);border-top:1px solid var(--rule);z-index:40}
 @media(min-width:900px){.callbar{display:none}footer{padding-bottom:2.5rem}}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 a,button,input,select,textarea,summary{min-height:44px}
 a:not(.btn){min-height:0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-/* v5 UI pass */
 .skip{position:absolute;left:-9999px;top:0}
-.skip:focus{left:1rem;top:1rem;z-index:100;background:#fff;color:#000;padding:.75rem 1rem;border:2px solid #000}
+.skip:focus{left:1rem;top:1rem;z-index:100;background:var(--white);color:var(--black);padding:.75rem 1rem;border:2px solid var(--black)}
 header .pnav{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 1.75rem;white-space:nowrap;padding:0 0 .25rem;border:0;font-size:1rem}
 @media(max-width:639px){header .pnav{gap:0 1.1rem;font-size:.875rem}}
 header .pnav::-webkit-scrollbar{display:none}
 .pnav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none;border-bottom:2px solid transparent}
 .pnav a:hover{border-bottom-color:currentColor}
 .callbar{padding-bottom:calc(.6rem + env(safe-area-inset-bottom))}
-.err{display:block;color:#b42318;font-weight:700;font-size:.875rem;margin-top:.25rem}
-.bad>input,.bad>select,.bad>textarea,.bad .size,.bad .seg{border-color:#b42318!important;box-shadow:inset 3px 0 0 #b42318}
-.bad .size,.bad .seg{border:2px solid #b42318;padding:.4rem}
-.ok>input,.ok>select{border-color:#2e7d4f!important}
-.summary{border:3px solid #b42318;padding:1rem 1.25rem;margin:0 0 1.25rem;background:#fff}
-.summary h4{margin:0 0 .5rem;font-size:1.125rem}
+.err{display:block;color:var(--error);font-weight:700;font-size:.875rem;margin-top:.25rem}
+.bad>input,.bad>select,.bad>textarea,.bad .size,.bad .seg{border-color:var(--error)!important;box-shadow:inset 3px 0 0 var(--error)}
+.bad .size,.bad .seg{border:2px solid var(--error);padding:.4rem}
+.ok>input,.ok>select{border-color:var(--success)!important}
+.summary{border:3px solid var(--error);padding:1rem 1.25rem;margin:0 0 1.25rem;background:var(--white)}
+.summary h3,.summary h4{margin:0 0 .5rem;font-size:1.125rem}
 .summary ul{margin:0;padding-left:1.1rem}
-.summary a{color:#b42318;font-weight:700}
-.sent{border-left:4px solid #2e7d4f;padding:.5rem .75rem;background:#f1f8f3;color:#1c4b30}
+.summary a{color:var(--error);font-weight:700}
+.sent{border-left:4px solid var(--success);padding:.5rem .75rem;background:var(--success-bg);color:var(--success-ink)}
 
+.follow{margin:0 0 .25rem;font-size:1rem}
 .legal{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin:0 0 1rem;font-size:1rem}
 .legal a{display:inline-flex;align-items:center;min-height:44px}
 .biz{font-size:.875rem;max-width:60rem}
 .pn{font-size:.875rem;margin:.5rem 0 0}
+
+
+a[href],button,summary,select,label[for],label:has(>input[type=radio]),label:has(>input[type=checkbox]),input[type=radio],input[type=checkbox]{cursor:pointer}
+:disabled{cursor:not-allowed}
+/* UI/UX Pro Max pass. Pressed buttons darken instead of moving, so nothing jitters. */
+.btn:active{filter:brightness(.88)}
+a,button,summary,select,input,textarea,label{touch-action:manipulation}
+a,.btn,button{transition:background-color .15s ease-out,color .15s ease-out,border-color .15s ease-out,filter .15s ease-out}
+html{color-scheme:light}
+/* WebP copies of every photo with the JPEG/PNG as fallback; picture adds no box of its own. */
+picture{display:contents}
+/* Large text settings: long words wrap instead of pushing the page sideways, and grid and flex children may shrink. */
+h1,h2,h3,p,li,dd,dt,blockquote,cite,a,.btn{overflow-wrap:break-word}
+h1,h2{hyphens:auto}
+main *,header *,footer *{min-width:0}
+.btn{white-space:normal;max-width:100%;text-align:center}
+.tag{white-space:normal;max-width:100%}
+.callbar>*{min-width:0}
+dd,dd a{overflow-wrap:anywhere}
+/* Keep a focused field clear of the fixed call bar on phones. */
+@media(max-width:899px){html{scroll-padding-bottom:5.5rem}}
+/* Tap areas of at least 44px for phone links that stand on their own line. */
+header a[href^="tel:"]{display:flex;align-items:center;justify-content:flex-end;min-height:44px}
+.facts dd a{display:inline-block;padding:.65rem 0}
+/* Large text settings: the keypad display and the contact choice wrap rather than run off the screen. */
+header .wrap{flex-wrap:wrap}
+.keypad .screen span{white-space:normal;overflow-wrap:anywhere}
+.seg{grid-template-columns:repeat(auto-fit,minmax(min(100%,7.5rem),1fr))}
+@media(max-width:519px){header .pnav{display:grid;grid-template-columns:1fr 1fr;column-gap:1rem;white-space:normal}}
+.facts dd{font-variant-numeric:tabular-nums}
+
+/* Pages other than the home page: long-form text column. */
 .doc{padding:clamp(2.5rem,6vw,4rem) 0 clamp(3rem,7vw,5rem)}
 .doc .col{max-width:44rem}
 .doc h1{font-size:clamp(2.25rem,5vw,3rem);line-height:1.1;margin:0 0 .75rem}
@@ -157,11 +197,11 @@ header .pnav::-webkit-scrollbar{display:none}
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
-<div class="demo-bar"><strong>Demo website</strong> · A sample made for G-Force Security to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
+<div class="demo-bar"><strong>Demo website.</strong> A sample made for G-Force Security to look at. Not live and not affiliated. Details taken from public listings, December 2026.</div>
 
 <header>
  <div class="wrap">
-  <a class="name" href="index.html"><img src="images/gforce-logo.png" alt="" width="280" height="245"><span><b>G-Force Security</b><small>Intruder alarms and CCTV, Harrogate</small></span></a>
+  <a class="name" href="index.html"><picture><source srcset="images/gforce-logo.webp" type="image/webp"><img src="images/gforce-logo.png" alt="" width="280" height="245"></picture><span><b>G-Force Security</b><small>Intruder alarms and CCTV, Harrogate</small></span></a>
   <p class="lh">Steve<br><a href="tel:+447866618368">07866&nbsp;618368</a></p>
  </div>
  <nav class="wrap pnav" aria-label="On this page"><a href="index.html#services">Services</a><a href="index.html#who">Homes and business</a><a href="index.html#reviews">Reviews</a><a href="index.html#enquiry">Send an enquiry</a></nav>
@@ -195,12 +235,13 @@ header .pnav::-webkit-scrollbar{display:none}
 
 <footer>
  <div class="wrap">
-  <p><strong style="color:#fff">G-Force Security</strong> · Intruder alarms and CCTV, Harrogate · <a href="tel:+447866618368">07866&nbsp;618368</a></p>
+  <p><strong style="color:#fff">G-Force Security</strong>, intruder alarms and CCTV in Harrogate. Call <a href="tel:+447866618368">07866&nbsp;618368</a>.</p>
+  <p class="follow">Find G-Force Security on <a href="https://nextdoor.co.uk/pages/g-force-security/">Nextdoor</a>.</p>
   <nav class="legal" aria-label="Legal"><a href="privacy.html">Privacy and cookies</a><a href="review-policy.html">Review policy</a><a href="accessibility.html">Accessibility</a></nav>
   <p class="biz">G-Force Security is the trading name of <span class="tag">PLACEHOLDER</span>Steve’s full legal name, a sole trader <span class="tag">CHECK</span>. Address: <span class="tag">PLACEHOLDER</span>Business address, Harrogate. Phone: <a href="tel:+447866618368">07866&nbsp;618368</a>. Email: <span class="tag">PLACEHOLDER</span>. VAT number: <span class="tag">PLACEHOLDER</span>only if VAT-registered.</p>
   <p class="fine">Demo website made as a sample. Not the official website of G-Force Security and not endorsed by them. Reviews are quoted word for word from public Google reviews; rating and count as shown on Google on 6 December 2026. Steve’s description is quoted from his public Nextdoor page.</p>
  </div>
 </footer>
-<div class="callbar"><a class="btn btn-blue" href="tel:+447866618368">Call Steve</a><a class="btn btn-line" href="index.html#enquiry">Enquire</a></div>
+<div class="callbar"><a class="btn btn-blue" href="tel:+447866618368">Call Steve</a><a class="btn btn-line" href="index.html#enquiry">Send an enquiry</a></div>
 </body>
 </html>
