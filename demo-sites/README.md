@@ -1,14 +1,14 @@
 # Demo sites: 5 local businesses with no website (6 Dec 2026)
 
-Spec sites for pitching. Nothing is published and no business has been contacted. Each folder has `index.html` (open it in a browser), mobile and desktop previews, and `notes.md` with the evidence, sources and placeholders.
+Spec sites for pitching. Nothing is published and no business has been contacted. Each website has its own folder. Inside it, `site/` is the code that Vercel serves, `legal/` lists the site's legal pages and what the owner still has to give, `design/` holds the design system and screenshots, and `photo-sources.md` says where each image came from. The folder's `README.md` explains it. The research notes behind each site are kept out of this repo while it is public.
 
 | Business | Where | Template | Google rating | Website evidence |
 |---|---|---|---|---|
-| [JL Plastering Services](jl-plastering-services-leeds/notes.md) (Jakub) | Cookridge, Leeds | Trades | 5.0 (38) | No site on Maps ("Add website"), none in search, guessed domains unregistered |
-| [Lupins Coffee & Cake House](lupins-knaresborough/notes.md) | 13 Castlegate, Knaresborough | Hospitality | 4.7 (194) | Same; café renamed from Number Thirteen on 1 Oct 2026 under new owner |
-| [Carol's Bonnie Dogs](carols-bonnie-dogs-knaresborough/notes.md) | 44 High St, Knaresborough | Appointment-based | 4.6 (56) | Same; bonniedogs.co.uk exists but is a disabled hosting page |
-| [K Addyman Butchers](k-addyman-butchers-harrogate/notes.md) (Keith & Sue) | 20 Commercial St, Harrogate | Small shop | 5.0 (91) | Same; Google listing is unclaimed |
-| [G-Force Security](g-force-security-harrogate/notes.md) (Steve) | Harrogate | Professional / B2B | 4.9 (13) | No site on Maps; a directory lists gforcesecurity.co.uk, which is broken (ownership unclear) |
+| [JL Plastering Services](jl-plastering-services-leeds/README.md) (Jakub) | Cookridge, Leeds | Trades | 5.0 (38) | No site on Maps ("Add website"), none in search, guessed domains unregistered |
+| [Lupins Coffee & Cake House](lupins-knaresborough/README.md) | 13 Castlegate, Knaresborough | Hospitality | 4.7 (194) | Same; café renamed from Number Thirteen on 1 Oct 2026 under new owner |
+| [Carol's Bonnie Dogs](carols-bonnie-dogs-knaresborough/README.md) | 44 High St, Knaresborough | Appointment-based | 4.6 (56) | Same; bonniedogs.co.uk exists but is a disabled hosting page |
+| [K Addyman Butchers](k-addyman-butchers-harrogate/README.md) (Keith & Sue) | 20 Commercial St, Harrogate | Small shop | 5.0 (91) | Same; Google listing is unclaimed |
+| [G-Force Security](g-force-security-harrogate/README.md) (Steve) | Harrogate | Professional / B2B | 4.9 (13) | No site on Maps; a directory lists gforcesecurity.co.uk, which is broken (ownership unclear) |
 
 ## Rules followed
 - Only facts found in public listings. No prices, accreditations, insurance, awards or "free quote" claims.
@@ -145,3 +145,19 @@ Backup of every page from before this pass: `_v16-legal-before/`. Full write-up,
 - **Lupins:** the 4.7 from 194 reviews is mostly about Number Thirteen under the previous owner, so the hero, reviews section and review policy now say so, and the rating is out of the meta description.
 - **Privacy notices:** new sections on people named in reviews (legitimate interests, removal on request) and on hosting server logs (PLACEHOLDER for the host and retention), the right to object listed, dated 10 Dec 2026.
 - **Footers:** a line saying the name, logo and photos belong to the business and the photographers and are used only to show the business this sample.
+
+## One folder per website (10 Dec 2026)
+The repo now has one folder per site:
+
+```
+demo-sites/
+  LEGAL-REVIEW.md, LEGAL-AND-LAUNCH-CHECKLIST.md, PHOTO-SOURCES.md   (all five sites)
+  <site>/
+    README.md          what the site is, its preview link, how to edit it
+    site/              the website code that Vercel serves (pages, legal pages, images, fonts, vercel.json)
+    legal/README.md    this site's legal pages and the owner's to-do list before launch
+    design/            design-system.md and desktop and mobile screenshots
+    photo-sources.md   where each logo and photo came from
+```
+
+Each Vercel project's root directory is now `demo-sites/<site>/site`. The research notes (`notes.md`) are held back from the repo while it is public, because they include home addresses and unconfirmed surnames that the sites deliberately leave out.
